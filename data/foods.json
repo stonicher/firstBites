@@ -1,0 +1,807 @@
+{
+ "seedVersion": 1,
+ "foods": [
+  {
+   "id": "sweet-potato",
+   "name": "Sweet potato",
+   "category": "vegetable",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cook until soft enough to mash. Serve mashed or pur\u00e9ed. Or soft-cooked finger-sized pieces.",
+    "9-11": "Cook until soft. Mashed, or soft pieces about the size of an adult finger that squash easily.",
+    "12+": "Soft-cooked pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "carrot",
+   "name": "Carrot",
+   "category": "vegetable",
+   "allergens": [],
+   "chokingRisk": "caution",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cook until soft enough to mash. Serve mashed or pur\u00e9ed. Or soft-cooked finger-sized pieces.",
+    "9-11": "Cook until soft. Mashed, or soft pieces about the size of an adult finger that squash easily.",
+    "12+": "Cooked soft pieces; no hard raw sticks or chunks."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false,
+   "notes": "Raw carrot is a choking hazard; always cook until soft."
+  },
+  {
+   "id": "broccoli",
+   "name": "Broccoli",
+   "category": "vegetable",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cook until soft enough to mash. Serve mashed or pur\u00e9ed. Or soft-cooked finger-sized pieces.",
+    "9-11": "Cook until soft. Mashed, or soft pieces about the size of an adult finger that squash easily.",
+    "12+": "Soft-cooked pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "parsnip",
+   "name": "Parsnip",
+   "category": "vegetable",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cook until soft enough to mash. Serve mashed or pur\u00e9ed. Or soft-cooked finger-sized pieces.",
+    "9-11": "Cook until soft. Mashed, or soft pieces about the size of an adult finger that squash easily.",
+    "12+": "Soft-cooked pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "butternut-squash",
+   "name": "Butternut squash",
+   "category": "vegetable",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cook until soft enough to mash. Serve mashed or pur\u00e9ed. Or soft-cooked finger-sized pieces.",
+    "9-11": "Cook until soft. Mashed, or soft pieces about the size of an adult finger that squash easily.",
+    "12+": "Soft-cooked pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "green-beans",
+   "name": "Green beans",
+   "category": "vegetable",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cook until soft enough to mash. Serve mashed or pur\u00e9ed. Or soft-cooked finger-sized pieces.",
+    "9-11": "Cook until soft. Mashed, or soft pieces about the size of an adult finger that squash easily.",
+    "12+": "Soft-cooked pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "peas",
+   "name": "Peas",
+   "category": "vegetable",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cook until soft enough to mash. Serve mashed or pur\u00e9ed. Or soft-cooked finger-sized pieces.",
+    "9-11": "Cook until soft. Mashed, or soft pieces about the size of an adult finger that squash easily.",
+    "12+": "Soft-cooked pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "zucchini",
+   "name": "Zucchini",
+   "category": "vegetable",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cook until soft enough to mash. Serve mashed or pur\u00e9ed. Or soft-cooked finger-sized pieces.",
+    "9-11": "Cook until soft. Mashed, or soft pieces about the size of an adult finger that squash easily.",
+    "12+": "Soft-cooked pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "cauliflower",
+   "name": "Cauliflower",
+   "category": "vegetable",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cook until soft enough to mash. Serve mashed or pur\u00e9ed. Or soft-cooked finger-sized pieces.",
+    "9-11": "Cook until soft. Mashed, or soft pieces about the size of an adult finger that squash easily.",
+    "12+": "Soft-cooked pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "potato",
+   "name": "Potato",
+   "category": "vegetable",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cook until soft enough to mash. Serve mashed or pur\u00e9ed. Or soft-cooked finger-sized pieces.",
+    "9-11": "Cook until soft. Mashed, or soft pieces about the size of an adult finger that squash easily.",
+    "12+": "Soft-cooked pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "corn",
+   "name": "Corn",
+   "category": "vegetable",
+   "allergens": [],
+   "chokingRisk": "high",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Not as whole kernels. Cooked and blended smooth only.",
+    "9-11": "Cooked, blended or mashed. No whole kernels.",
+    "12+": "Cooked; avoid whole kernels while chewing is still developing."
+   },
+   "sourceIds": [
+    "cdc-choke"
+   ],
+   "reviewed": false,
+   "notes": "Whole corn kernels, cooked or raw, are listed as a choking hazard."
+  },
+  {
+   "id": "tomato",
+   "name": "Tomato",
+   "category": "vegetable",
+   "allergens": [],
+   "chokingRisk": "caution",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Peeled, cooked and mashed.",
+    "9-11": "Soft pieces; quarter cherry tomatoes.",
+    "12+": "Quarter cherry and grape tomatoes."
+   },
+   "sourceIds": [
+    "cdc-choke",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "avocado",
+   "name": "Avocado",
+   "category": "fruit",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Ripe, mashed, or a soft finger-sized strip.",
+    "9-11": "Mashed or soft pieces.",
+    "12+": "Soft pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "banana",
+   "name": "Banana",
+   "category": "fruit",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Ripe, mashed, or a finger-length piece to hold.",
+    "9-11": "Mashed or small soft pieces.",
+    "12+": "Soft pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "pear",
+   "name": "Pear",
+   "category": "fruit",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cooked until soft and mashed, or very ripe and mashed.",
+    "9-11": "Very ripe soft pieces, or cooked.",
+    "12+": "Ripe soft pieces; remove core and seeds."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "apple",
+   "name": "Apple",
+   "category": "fruit",
+   "allergens": [],
+   "chokingRisk": "high",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cooked until soft and mashed (no raw pieces).",
+    "9-11": "Cooked soft pieces, or finely grated raw.",
+    "12+": "Cooked, grated, or very thin slices; no hard raw chunks."
+   },
+   "sourceIds": [
+    "cdc-choke",
+    "nhs-first"
+   ],
+   "reviewed": false,
+   "notes": "Hard raw apple pieces are a choking hazard."
+  },
+  {
+   "id": "grapes",
+   "name": "Grapes",
+   "category": "fruit",
+   "allergens": [],
+   "chokingRisk": "high",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Not whole. Quartered lengthwise, or mashed.",
+    "9-11": "Quartered.",
+    "12+": "Quartered; never whole while choking risk is high."
+   },
+   "sourceIds": [
+    "cdc-choke",
+    "nhs-first",
+    "aap-choke"
+   ],
+   "reviewed": false,
+   "notes": "Whole grapes are a choking hazard. AAP suggests pieces no larger than half an inch."
+  },
+  {
+   "id": "blueberries",
+   "name": "Blueberries",
+   "category": "fruit",
+   "allergens": [],
+   "chokingRisk": "caution",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Mashed or flattened.",
+    "9-11": "Flattened or cut into small pieces.",
+    "12+": "Cut or flattened."
+   },
+   "sourceIds": [
+    "cdc-choke"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "strawberries",
+   "name": "Strawberries",
+   "category": "fruit",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Mashed, or a large soft piece to hold.",
+    "9-11": "Small soft pieces.",
+    "12+": "Small pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "melon",
+   "name": "Melon",
+   "category": "fruit",
+   "allergens": [],
+   "chokingRisk": "caution",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Ripe, soft, mashed or thin strips; no rind.",
+    "9-11": "Small soft pieces; no melon balls.",
+    "12+": "Small pieces; no melon balls."
+   },
+   "sourceIds": [
+    "cdc-choke"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "mango",
+   "name": "Mango",
+   "category": "fruit",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Ripe, mashed, or a soft strip.",
+    "9-11": "Soft pieces.",
+    "12+": "Soft pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "peach",
+   "name": "Peach",
+   "category": "fruit",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Ripe or cooked, mashed; remove pit and skin.",
+    "9-11": "Soft pieces, pit removed.",
+    "12+": "Soft pieces, pit removed."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "raisins",
+   "name": "Raisins",
+   "category": "fruit",
+   "allergens": [],
+   "chokingRisk": "high",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Not as dried pieces. Soak or cook and blend into food.",
+    "9-11": "Cooked into food only.",
+    "12+": "Cooked or soaked into food while choking risk is high."
+   },
+   "sourceIds": [
+    "cdc-choke"
+   ],
+   "reviewed": false,
+   "notes": "Uncooked dried fruit is a choking hazard."
+  },
+  {
+   "id": "egg",
+   "name": "Egg",
+   "category": "protein",
+   "allergens": [
+    "egg"
+   ],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Fully cooked (white and yolk solid). Scrambled, or hard-boiled and mashed.",
+    "9-11": "Fully cooked, scrambled or strips of omelette.",
+    "12+": "Fully cooked."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first",
+    "nhs-avoid"
+   ],
+   "reviewed": false,
+   "notes": "Common allergen: introduce on its own, in a small amount."
+  },
+  {
+   "id": "peanut",
+   "name": "Peanut (as peanut butter)",
+   "category": "protein",
+   "allergens": [
+    "peanut"
+   ],
+   "chokingRisk": "high",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Smooth peanut butter thinned or stirred into food, or spread thinly. Never whole peanuts or spoonfuls.",
+    "9-11": "Thinly spread or mixed into food.",
+    "12+": "Thinly spread or mixed into food. No whole peanuts."
+   },
+   "sourceIds": [
+    "niaid-peanut",
+    "cdc-choke",
+    "nhs-avoid"
+   ],
+   "reviewed": false,
+   "notes": "Check the peanut risk group in the allergen tracker first. Severe eczema or egg allergy: talk to your pediatrician before introducing."
+  },
+  {
+   "id": "almond",
+   "name": "Almond (ground or as butter)",
+   "category": "protein",
+   "allergens": [
+    "treeNut"
+   ],
+   "chokingRisk": "high",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Finely ground into food, or smooth nut butter spread thinly. Never whole or chopped.",
+    "9-11": "Ground or thinly spread.",
+    "12+": "Ground or thinly spread. No whole nuts."
+   },
+   "sourceIds": [
+    "cdc-choke",
+    "nhs-avoid"
+   ],
+   "reviewed": false,
+   "notes": "Whole nuts: NHS says not under 5."
+  },
+  {
+   "id": "cashew",
+   "name": "Cashew (ground or as butter)",
+   "category": "protein",
+   "allergens": [
+    "treeNut"
+   ],
+   "chokingRisk": "high",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Finely ground into food, or smooth butter spread thinly. Never whole or chopped.",
+    "9-11": "Ground or thinly spread.",
+    "12+": "Ground or thinly spread. No whole nuts."
+   },
+   "sourceIds": [
+    "cdc-choke",
+    "nhs-avoid"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "sesame",
+   "name": "Sesame (tahini)",
+   "category": "protein",
+   "allergens": [
+    "sesame"
+   ],
+   "chokingRisk": "caution",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Smooth tahini stirred into food or spread thinly.",
+    "9-11": "Tahini mixed in or spread thinly; no loose seeds.",
+    "12+": "Tahini; seeded breads only once chewing is reliable."
+   },
+   "sourceIds": [
+    "cdc-choke",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "chicken",
+   "name": "Chicken",
+   "category": "protein",
+   "allergens": [],
+   "chokingRisk": "caution",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cooked through, finely shredded or minced and mixed with a soft food; no bones or skin.",
+    "9-11": "Cooked, shredded or minced.",
+    "12+": "Small tender pieces; no tough chunks."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "cdc-choke"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "beef",
+   "name": "Beef",
+   "category": "protein",
+   "allergens": [],
+   "chokingRisk": "caution",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cooked through, minced/ground and soft; no fat or bones.",
+    "9-11": "Ground, or very tender shredded.",
+    "12+": "Small tender pieces; no tough chunks."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "cdc-choke"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "salmon",
+   "name": "Salmon",
+   "category": "protein",
+   "allergens": [
+    "fish"
+   ],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cooked through, flaked; check carefully for bones.",
+    "9-11": "Flaked, bones removed.",
+    "12+": "Flaked, bones removed."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "cdc-choke",
+    "nhs-first"
+   ],
+   "reviewed": false,
+   "notes": "Common allergen: introduce on its own, in a small amount."
+  },
+  {
+   "id": "shrimp",
+   "name": "Shrimp",
+   "category": "protein",
+   "allergens": [
+    "shellfish"
+   ],
+   "chokingRisk": "caution",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Fully cooked, minced finely into food.",
+    "9-11": "Fully cooked, minced or small pieces.",
+    "12+": "Fully cooked, small pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-avoid"
+   ],
+   "reviewed": false,
+   "notes": "Never raw or lightly cooked shellfish."
+  },
+  {
+   "id": "beans",
+   "name": "Beans (black, pinto)",
+   "category": "protein",
+   "allergens": [],
+   "chokingRisk": "caution",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cooked soft and mashed. No whole beans.",
+    "9-11": "Mashed or flattened.",
+    "12+": "Flattened or mashed while choking risk is high."
+   },
+   "sourceIds": [
+    "cdc-choke"
+   ],
+   "reviewed": false,
+   "notes": "Whole beans are listed as a choking hazard."
+  },
+  {
+   "id": "lentils",
+   "name": "Lentils",
+   "category": "protein",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Cooked soft and mashed or pur\u00e9ed.",
+    "9-11": "Cooked soft.",
+    "12+": "Cooked soft."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "tofu",
+   "name": "Tofu",
+   "category": "protein",
+   "allergens": [
+    "soy"
+   ],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Soft, mashed, or finger-sized strips.",
+    "9-11": "Soft pieces.",
+    "12+": "Soft pieces."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-first"
+   ],
+   "reviewed": false,
+   "notes": "Common allergen: introduce on its own, in a small amount."
+  },
+  {
+   "id": "yogurt",
+   "name": "Plain yogurt (full fat)",
+   "category": "dairy",
+   "allergens": [
+    "milk"
+   ],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Plain, unsweetened, pasteurised, on a spoon.",
+    "9-11": "Plain, unsweetened.",
+    "12+": "Plain, unsweetened."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "cdc-limit",
+    "nhs-avoid"
+   ],
+   "reviewed": false,
+   "notes": "Fine before 12 months; cow's milk as a drink is not."
+  },
+  {
+   "id": "cheese",
+   "name": "Cheese (pasteurised)",
+   "category": "dairy",
+   "allergens": [
+    "milk"
+   ],
+   "chokingRisk": "caution",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Pasteurised, full fat; grated or melted. No chunks.",
+    "9-11": "Grated or thin slices.",
+    "12+": "Thin slices or small pieces. No string cheese chunks or cubes."
+   },
+   "sourceIds": [
+    "cdc-choke",
+    "nhs-avoid",
+    "cdc-limit"
+   ],
+   "reviewed": false,
+   "notes": "Avoid unpasteurised and soft mould-ripened or blue cheeses unless cooked."
+  },
+  {
+   "id": "oatmeal",
+   "name": "Oatmeal / oat cereal",
+   "category": "grain",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Iron-fortified oat cereal or smooth porridge.",
+    "9-11": "Thicker porridge.",
+    "12+": "Porridge or soft oat fingers."
+   },
+   "sourceIds": [
+    "cdc-start"
+   ],
+   "reviewed": false,
+   "notes": "Use a variety of fortified cereals, not only rice cereal."
+  },
+  {
+   "id": "wheat",
+   "name": "Wheat (pasta, bread)",
+   "category": "grain",
+   "allergens": [
+    "wheat"
+   ],
+   "chokingRisk": "caution",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Soft-cooked pasta mashed, or wheat cereal.",
+    "9-11": "Soft-cooked pasta pieces; toast strips.",
+    "12+": "Pasta, bread, toast. Avoid seeded breads early on."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "cdc-choke",
+    "nhs-first"
+   ],
+   "reviewed": false,
+   "notes": "Common allergen (gluten): introduce on its own, in a small amount."
+  },
+  {
+   "id": "rice",
+   "name": "Rice",
+   "category": "grain",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Soft-cooked and mashed; vary grains (oat, barley) rather than relying on rice cereal.",
+    "9-11": "Soft-cooked.",
+    "12+": "Cooked."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "nhs-avoid"
+   ],
+   "reviewed": false,
+   "notes": "No rice drinks as a milk substitute."
+  },
+  {
+   "id": "honey",
+   "name": "Honey",
+   "category": "other",
+   "allergens": [],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Do not give.",
+    "9-11": "Do not give.",
+    "12+": "OK after 12 months."
+   },
+   "sourceIds": [
+    "cdc-limit",
+    "nhs-avoid"
+   ],
+   "reviewed": false,
+   "notes": "Risk of infant botulism. Not in cooking, on a pacifier or in water.",
+   "avoidUntilMonths": 12
+  },
+  {
+   "id": "cows-milk",
+   "name": "Cow's milk (as a drink)",
+   "category": "dairy",
+   "allergens": [
+    "milk"
+   ],
+   "chokingRisk": "low",
+   "minAgeMonths": 6,
+   "prep": {
+    "6-8": "Not as a drink. Small amounts in cooking are fine.",
+    "9-11": "Not as a drink.",
+    "12+": "Can be a drink from 12 months."
+   },
+   "sourceIds": [
+    "cdc-start",
+    "cdc-limit",
+    "nhs-first"
+   ],
+   "reviewed": false,
+   "avoidUntilMonths": 12
+  }
+ ]
+}

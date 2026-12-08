@@ -1,0 +1,12 @@
+{
+  "seedVersion": 1,
+  "sources": [
+    {"id": "cdc-start", "publisher": "CDC", "title": "When, What, and How to Introduce Solid Foods", "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html", "licence": "US government work; credit CDC, no endorsement implied", "accessed": "2026-12-04"},
+    {"id": "cdc-choke", "publisher": "CDC", "title": "Choking Hazards", "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html", "licence": "US government work; credit CDC, no endorsement implied", "accessed": "2026-12-04"},
+    {"id": "cdc-limit", "publisher": "CDC", "title": "Foods and Drinks to Avoid or Limit", "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html", "licence": "US government work; credit CDC, no endorsement implied", "accessed": "2026-12-04"},
+    {"id": "niaid-peanut", "publisher": "NIAID / NIH", "title": "Guidelines for the Prevention of Peanut Allergy in the United States: Summary for Parents and Caregivers (2017)", "url": "https://www.niaid.nih.gov/sites/default/files/peanut-allergy-prevention-guidelines-parent-summary.pdf", "licence": "US government work", "accessed": "2026-12-04"},
+    {"id": "nhs-first", "publisher": "NHS (England)", "title": "Baby's first solid foods", "url": "https://www.nhs.uk/baby/weaning-and-feeding/babys-first-solid-foods/", "licence": "Contains public sector information licensed under the Open Government Licence v3.0", "accessed": "2026-12-04"},
+    {"id": "nhs-avoid", "publisher": "NHS (England)", "title": "Foods to avoid giving babies and young children", "url": "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/", "licence": "Contains public sector information licensed under the Open Government Licence v3.0", "accessed": "2026-12-04"},
+    {"id": "aap-choke", "publisher": "American Academy of Pediatrics (HealthyChildren.org)", "title": "Choking Prevention for Babies & Children", "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx", "licence": "Copyright AAP, all rights reserved: link only", "accessed": "2026-12-04"}
+  ]
+}

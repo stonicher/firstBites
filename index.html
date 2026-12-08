@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>First Bites</title>
+<meta name="description" content="A personal starting-solids food log and guide. Data stays on the device.">
+<meta name="theme-color" content="#1f5c3a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="First Bites">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top" id="top"></header>
+<main><div class="wrap" id="view"><p class="empty">Loading…</p></div></main>
+<button class="btn fab" id="fab" hidden>+ Log a food</button>
+<nav class="tabs" aria-label="Sections">
+<button data-tab="foods"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="7"/><path d="M12 6c0-2 1-3 3-3"/></svg>Foods</button>
+<button data-tab="log"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>Log</button>
+<button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3a9 9 0 1 1-9 9"/><path d="M12 3a9 9 0 0 0-9 9" stroke-dasharray="2 3"/></svg>Progress</button>
+<button data-tab="safety"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v5M12 16v.5" stroke-linecap="round"/></svg>Safety</button>
+<button data-tab="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Backup</button>
+</nav>
+<dialog id="sheet"><div class="sheet" id="sheet-body"></div></dialog>
+<div class="gate" id="gate" hidden><div class="inner">
+<h1>First Bites</h1>
+<p>A personal log for starting solid foods, with guidance from the CDC, NIH and NHS.</p>
+<p><b>This is not medical advice.</b> Check with your pediatrician before starting solids and about allergens, especially if your baby has eczema or a known food allergy. In an emergency, call 911.</p>
+<p>Everything you log stays on this phone. Save a backup file now and then from the Backup tab.</p>
+<button class="btn block" id="ack">I understand</button>
+</div></div>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); }); }
+</script>
+</body>
+</html>
